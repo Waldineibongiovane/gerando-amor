@@ -1,0 +1,672 @@
+{
+  "site": {
+    "titulo": "Gerando Amor",
+    "subtitulo": "Cartilha Digital para Gestantes",
+    "aviso": "Este material é educativo e não substitui avaliação de profissionais de saúde. Em caso de urgência, procure o serviço de saúde mais próximo.",
+    "atualizado": "Fevereiro de 2026"
+  },
+  "inicio": {
+    "titulo": "Bem-vinda ao Gerando Amor",
+    "subtitulo": "Um guia rápido e confiável para apoiar você na gestação, parto e pós-parto — com linguagem simples.",
+    "cards": [
+      {
+        "titulo": "Trilhas",
+        "descricao": "Acompanhe cada fase da gestação e pós-parto com orientações práticas.",
+        "link": "#trilhas",
+        "icone": "🤰"
+      },
+      {
+        "titulo": "Sinais de Alerta",
+        "descricao": "Saiba quando procurar ajuda médica com urgência.",
+        "link": "#alertas",
+        "icone": "⚠️"
+      },
+      {
+        "titulo": "Ferramentas Úteis",
+        "descricao": "Calculadoras, checklists e recursos para o dia a dia.",
+        "link": "#ferramentas",
+        "icone": "🛠️"
+      }
+    ],
+    "como_usar": [
+      {
+        "passo": 1,
+        "titulo": "Escolha uma seção",
+        "descricao": "Use o menu acima para navegar pelas seções que mais interessam a você."
+      },
+      {
+        "passo": 2,
+        "titulo": "Leia com calma",
+        "descricao": "As informações são organizadas de forma simples. Leia no seu ritmo."
+      },
+      {
+        "passo": 3,
+        "titulo": "Leve à consulta",
+        "descricao": "Anote suas dúvidas e leve para conversar com seu médico ou enfermeiro."
+      }
+    ]
+  },
+  "trilhas": {
+    "titulo": "Trilhas — Conteúdo Guiado por Fases",
+    "descricao": "Acompanhe cada etapa da sua jornada com orientações organizadas por período.",
+    "gestacao": [
+      {
+        "titulo": "1º Trimestre (0–13 semanas)",
+        "orientacoes": [
+          "Confirme a gravidez com teste de farmácia e exame de sangue (beta-hCG).",
+          "Agende sua primeira consulta de pré-natal o mais cedo possível.",
+          "Comece a tomar ácido fólico (se ainda não toma) — pergunte ao médico a dose.",
+          "É normal sentir enjoo, cansaço e sono excessivo nessa fase.",
+          "Evite automedicação. Sempre consulte antes de tomar qualquer remédio.",
+          "Beba bastante água e faça refeições leves e frequentes.",
+          "Converse com alguém de confiança sobre como está se sentindo."
+        ],
+        "checklist": [
+          "Teste de gravidez confirmado",
+          "Primeira consulta de pré-natal agendada",
+          "Ácido fólico iniciado",
+          "Exames iniciais solicitados (sangue, urina, ultrassom)",
+          "Cartão da gestante recebido"
+        ]
+      },
+      {
+        "titulo": "2º Trimestre (14–27 semanas)",
+        "orientacoes": [
+          "Os enjoos costumam melhorar. O apetite pode aumentar.",
+          "A barriga começa a crescer — use roupas confortáveis.",
+          "Você pode começar a sentir o bebê se mexer (geralmente entre 18–22 semanas).",
+          "Continue o pré-natal com consultas regulares (mensais, em geral).",
+          "Faça os exames do segundo trimestre (ultrassom morfológico, glicemia, etc).",
+          "Pratique atividade física leve, como caminhada, se liberada pelo médico.",
+          "Cuide da postura e do sono — deitar de lado (esquerdo) é mais confortável."
+        ],
+        "checklist": [
+          "Ultrassom morfológico realizado",
+          "Exames do 2º trimestre em dia",
+          "Movimentos do bebê percebidos",
+          "Vacinas em dia (dTpa, influenza)",
+          "Consultas de pré-natal regulares"
+        ]
+      },
+      {
+        "titulo": "3º Trimestre (28–40 semanas)",
+        "orientacoes": [
+          "O bebê está crescendo rápido — é normal sentir mais cansaço e falta de ar.",
+          "Contrações de treinamento (Braxton Hicks) podem aparecer — são irregulares e não doem muito.",
+          "Prepare a bolsa da maternidade com antecedência.",
+          "Converse com seu médico sobre o plano de parto.",
+          "Fique atenta aos movimentos do bebê. Se diminuírem, procure atendimento.",
+          "Consultas passam a ser quinzenais ou semanais.",
+          "Descanse sempre que puder e peça ajuda para tarefas pesadas."
+        ],
+        "checklist": [
+          "Bolsa da maternidade pronta",
+          "Plano de parto conversado com o médico",
+          "Documentos separados (RG, cartão do pré-natal, cartão do plano)",
+          "Consultas quinzenais/semanais em dia",
+          "Pediatra escolhido para o bebê"
+        ]
+      }
+    ],
+    "pos_parto": [
+      {
+        "titulo": "1ª Semana após o parto",
+        "orientacoes": [
+          "Descanse o máximo possível — aceite ajuda de familiares.",
+          "É normal ter sangramento (lóquios) nos primeiros dias.",
+          "Amamente o bebê em livre demanda (sempre que ele pedir).",
+          "Cuide da higiene da região do parto (lavagem com água e sabão neutro).",
+          "Observe sinais de alerta: febre, sangramento intenso, dor forte.",
+          "É normal sentir uma montanha-russa de emoções — o 'baby blues' é comum.",
+          "Mantenha a consulta de retorno agendada."
+        ],
+        "checklist": [
+          "Registro de nascimento providenciado",
+          "Teste do pezinho realizado (entre 3º e 5º dia)",
+          "Primeira consulta do bebê agendada",
+          "Amamentação iniciada",
+          "Rede de apoio ativada (família, amigos)"
+        ]
+      },
+      {
+        "titulo": "2–6 Semanas após o parto",
+        "orientacoes": [
+          "Continue amamentando em livre demanda.",
+          "O sangramento vai diminuindo aos poucos.",
+          "Retome atividades leves gradualmente — sem pressa.",
+          "Converse sobre como se sente. Se a tristeza persistir por mais de 2 semanas, procure ajuda.",
+          "Faça a consulta de puerpério (retorno com o obstetra).",
+          "Converse sobre métodos contraceptivos com seu médico.",
+          "Cuide da sua alimentação — você precisa de energia para amamentar."
+        ],
+        "checklist": [
+          "Consulta de puerpério realizada",
+          "Vacinas do bebê em dia (BCG, Hepatite B)",
+          "Método contraceptivo discutido",
+          "Saúde emocional avaliada",
+          "Amamentação estabelecida"
+        ]
+      }
+    ]
+  },
+  "prenatal": {
+    "titulo": "Pré-natal",
+    "descricao": "O acompanhamento pré-natal é essencial para uma gestação saudável. Veja o que esperar em cada fase.",
+    "exames": [
+      {
+        "trimestre": "1º Trimestre",
+        "lista": [
+          "Hemograma completo (exame de sangue geral)",
+          "Tipo sanguíneo e fator Rh",
+          "Glicemia de jejum (açúcar no sangue)",
+          "Exame de urina e urocultura",
+          "Sorologias: HIV, sífilis (VDRL), hepatite B e C, toxoplasmose, rubéola",
+          "Ultrassom transvaginal (para confirmar idade gestacional)",
+          "Papanicolau (se não estiver em dia)"
+        ]
+      },
+      {
+        "trimestre": "2º Trimestre",
+        "lista": [
+          "Ultrassom morfológico (entre 20–24 semanas)",
+          "Teste de tolerância à glicose — TOTG (entre 24–28 semanas)",
+          "Hemograma de controle",
+          "Exame de urina de controle",
+          "Sorologia para toxoplasmose (se resultado anterior foi negativo)"
+        ]
+      },
+      {
+        "trimestre": "3º Trimestre",
+        "lista": [
+          "Hemograma de controle",
+          "Sorologias de controle (HIV, sífilis, hepatite B)",
+          "Exame de urina e urocultura",
+          "Pesquisa de Streptococcus do grupo B (swab vaginal/retal, entre 35–37 semanas)",
+          "Ultrassom obstétrico (para avaliar posição do bebê e líquido amniótico)",
+          "Cardiotocografia (se indicada pelo médico)"
+        ]
+      }
+    ],
+    "vacinas": [
+      {
+        "nome": "dTpa (difteria, tétano e coqueluche)",
+        "quando": "Entre 20 e 36 semanas de gestação",
+        "obs": "Protege o bebê contra coqueluche nos primeiros meses de vida."
+      },
+      {
+        "nome": "Influenza (gripe)",
+        "quando": "Em qualquer fase da gestação, durante a campanha",
+        "obs": "Gestantes têm mais risco de complicações da gripe."
+      },
+      {
+        "nome": "Hepatite B",
+        "quando": "Se não vacinada anteriormente, iniciar o esquema",
+        "obs": "Protege contra a hepatite B, que pode ser transmitida ao bebê."
+      },
+      {
+        "nome": "COVID-19",
+        "quando": "Conforme orientação do Ministério da Saúde",
+        "obs": "Consulte seu médico sobre a dose de reforço."
+      }
+    ],
+    "sinais_comuns_vs_alerta": {
+      "comuns": [
+        "Enjoo e vômitos leves (especialmente no 1º trimestre)",
+        "Cansaço e sono excessivo",
+        "Dor leve nas costas",
+        "Inchaço leve nos pés no final do dia",
+        "Azia e refluxo",
+        "Vontade frequente de urinar",
+        "Cólicas leves no início da gestação"
+      ],
+      "alerta": [
+        "Sangramento vaginal em qualquer fase",
+        "Dor abdominal forte ou que não passa",
+        "Perda de líquido pela vagina",
+        "Febre acima de 37,8 °C",
+        "Dor de cabeça intensa que não melhora",
+        "Visão turva ou embaçada",
+        "Inchaço repentino no rosto ou mãos",
+        "Redução dos movimentos do bebê"
+      ]
+    },
+    "dicas_alimentacao": [
+      "Beba pelo menos 2 litros de água por dia.",
+      "Coma frutas, verduras e legumes variados todos os dias.",
+      "Prefira alimentos integrais (pão integral, arroz integral).",
+      "Evite alimentos crus ou mal cozidos (sushi, carne mal passada, ovos crus).",
+      "Reduza o consumo de cafeína (máximo 200 mg/dia — cerca de 1 xícara de café).",
+      "Evite bebidas alcoólicas — não existe quantidade segura na gestação.",
+      "Faça refeições menores e mais frequentes para evitar enjoo e azia.",
+      "Descanse sempre que possível — o sono é fundamental."
+    ],
+    "perguntas_consulta": [
+      "Meus exames estão todos normais?",
+      "O bebê está crescendo bem?",
+      "Preciso tomar alguma vitamina ou suplemento?",
+      "Posso fazer exercício físico? Qual tipo?",
+      "Tenho algum risco especial nesta gestação?",
+      "Quando devo voltar para a próxima consulta?",
+      "Quais sinais devo observar até a próxima consulta?",
+      "Posso continuar tomando meus medicamentos habituais?",
+      "Como está minha pressão arterial?",
+      "Já posso conversar sobre o plano de parto?"
+    ]
+  },
+  "parto": {
+    "titulo": "Parto",
+    "descricao": "Informações sobre os tipos de parto, como se preparar e seus direitos.",
+    "tipos": [
+      {
+        "nome": "Parto Normal (Vaginal)",
+        "descricao": "O bebê nasce pelo canal vaginal. É o tipo de parto mais natural e, quando possível, o mais recomendado pela OMS.",
+        "vantagens": [
+          "Recuperação mais rápida",
+          "Menor risco de infecção",
+          "Bebê recebe bactérias protetoras no canal de parto",
+          "Favorece o início da amamentação"
+        ]
+      },
+      {
+        "nome": "Cesárea (Cesariana)",
+        "descricao": "O bebê nasce por uma cirurgia no abdômen. É indicada quando há riscos para a mãe ou o bebê.",
+        "vantagens": [
+          "Pode ser necessária em emergências",
+          "Indicada em casos de placenta prévia, bebê em posição difícil, sofrimento fetal",
+          "Procedimento planejado quando há indicação médica"
+        ]
+      },
+      {
+        "nome": "Parto Humanizado",
+        "descricao": "Não é um 'tipo' diferente de parto, mas uma abordagem que respeita as escolhas da mulher, com menos intervenções desnecessárias.",
+        "vantagens": [
+          "Respeita o tempo do corpo da mulher",
+          "Permite movimentação livre durante o trabalho de parto",
+          "Incentiva o contato pele a pele imediato",
+          "Pode incluir uso de banheira, bola, música"
+        ]
+      }
+    ],
+    "plano_parto": {
+      "titulo": "Plano de Parto — Modelo Simples",
+      "descricao": "O plano de parto é um documento onde você registra suas preferências para o momento do nascimento. Converse com seu médico sobre cada item.",
+      "itens": [
+        "Quero ter acompanhante durante todo o trabalho de parto e parto.",
+        "Prefiro me movimentar livremente durante o trabalho de parto.",
+        "Gostaria de evitar episiotomia (corte no períneo), se possível.",
+        "Quero contato pele a pele imediato com o bebê após o nascimento.",
+        "Gostaria de amamentar na primeira hora de vida.",
+        "Prefiro que o cordão umbilical seja cortado após parar de pulsar.",
+        "Em caso de cesárea, gostaria de estar consciente e com acompanhante.",
+        "Não desejo que ofereçam mamadeira ou chupeta ao bebê sem minha autorização."
+      ]
+    },
+    "quando_ir_maternidade": [
+      "Contrações regulares: a cada 5 minutos, durando cerca de 1 minuto, por pelo menos 1 hora.",
+      "Perda de líquido pela vagina (pode ser a bolsa rompendo — líquido claro, sem cheiro forte).",
+      "Sangramento vaginal vermelho vivo.",
+      "Dor abdominal forte e contínua.",
+      "Redução importante dos movimentos do bebê.",
+      "Febre, dor de cabeça intensa ou visão turva.",
+      "Na dúvida, vá à maternidade. É melhor ir e ser avaliada do que ficar em casa com risco."
+    ],
+    "direitos": [
+      "Direito a acompanhante de sua escolha durante todo o trabalho de parto, parto e pós-parto imediato (Lei nº 11.108/2005).",
+      "Direito a ser tratada com respeito e dignidade — violência obstétrica é crime.",
+      "Direito a receber informações claras sobre todos os procedimentos.",
+      "Direito a recusar procedimentos, desde que informada dos riscos.",
+      "Direito ao alojamento conjunto (ficar com o bebê no quarto).",
+      "Direito à licença-maternidade de pelo menos 120 dias (CLT).",
+      "Direito a estabilidade no emprego desde a confirmação da gravidez até 5 meses após o parto."
+    ],
+    "bolsa_maternidade": {
+      "titulo": "Checklist — Bolsa da Maternidade",
+      "mae": [
+        "Documentos: RG, CPF, cartão do pré-natal, cartão do plano de saúde",
+        "2–3 camisolas ou pijamas com abertura frontal (para amamentar)",
+        "Sutiã de amamentação",
+        "Calcinha confortável (de preferência descartável ou de algodão)",
+        "Absorvente noturno ou de pós-parto",
+        "Chinelo de borracha (para o banho)",
+        "Itens de higiene: escova de dente, pasta, sabonete, shampoo",
+        "Meias (os pés podem ficar frios)",
+        "Roupa para a saída da maternidade"
+      ],
+      "bebe": [
+        "3–4 bodies de manga curta e manga longa",
+        "3–4 macacões ou mijões",
+        "Meias e luvas",
+        "Touca",
+        "Fraldas descartáveis para recém-nascido",
+        "Manta leve",
+        "Roupa para a saída da maternidade",
+        "Bebê conforto (cadeirinha) para o carro — obrigatório"
+      ]
+    }
+  },
+  "puerperio": {
+    "titulo": "Puerpério (Pós-parto)",
+    "descricao": "O puerpério é o período após o parto em que o corpo da mulher se recupera. Dura em média 6 a 8 semanas, mas os cuidados continuam por mais tempo.",
+    "o_que_e": "O puerpério começa logo após o nascimento do bebê e é um período de grandes mudanças físicas e emocionais. Seu corpo está voltando ao estado anterior à gravidez, seus hormônios estão se ajustando e você está se adaptando à nova rotina com o bebê. É completamente normal precisar de ajuda e tempo.",
+    "sangramento_colicas": [
+      "Após o parto, é normal ter sangramento vaginal chamado lóquios.",
+      "Nos primeiros dias, o sangramento é mais intenso e vermelho vivo.",
+      "Aos poucos, vai diminuindo e mudando de cor (rosado, marrom, amarelado).",
+      "Pode durar até 40 dias.",
+      "Cólicas leves são normais — o útero está voltando ao tamanho normal.",
+      "Use absorvente noturno. Não use absorvente interno (tampão)."
+    ],
+    "cuidados_pontos": [
+      "Se teve parto normal com episiotomia: lave a região com água e sabão neutro após usar o banheiro. Seque com cuidado.",
+      "Se teve cesárea: mantenha o curativo limpo e seco conforme orientação médica. Não faça esforço para não forçar os pontos.",
+      "Observe sinais de infecção: vermelhidão, inchaço, secreção com mau cheiro ou febre.",
+      "Os pontos geralmente são absorvíveis (caem sozinhos). Se não forem, o médico retirará na consulta de retorno."
+    ],
+    "saude_mental": {
+      "titulo": "Saúde Mental e Rede de Apoio",
+      "conteudo": [
+        "É muito comum sentir tristeza, choro fácil e irritabilidade nos primeiros dias — isso se chama 'baby blues' e costuma passar em até 2 semanas.",
+        "Se a tristeza persistir, se você sentir que não consegue cuidar do bebê, tiver pensamentos ruins ou se sentir sem esperança, procure ajuda — pode ser depressão pós-parto.",
+        "Depressão pós-parto não é frescura e não é culpa sua. É uma condição médica tratável.",
+        "Aceite ajuda de familiares e amigos. Você não precisa dar conta de tudo sozinha.",
+        "Durma quando o bebê dormir, se possível.",
+        "Converse com alguém de confiança sobre como se sente.",
+        "Se precisar, ligue para o CVV (188) ou procure uma UBS."
+      ]
+    },
+    "quando_procurar_atendimento": [
+      "Febre acima de 37,8 °C",
+      "Sangramento que aumenta em vez de diminuir",
+      "Sangramento com coágulos grandes ou cheiro forte",
+      "Dor intensa na barriga, no peito ou na cabeça",
+      "Vermelhidão, inchaço ou secreção nos pontos da cesárea ou episiotomia",
+      "Dificuldade para respirar",
+      "Dor ou inchaço em uma das pernas (pode ser trombose)",
+      "Tristeza intensa que não melhora após 2 semanas",
+      "Pensamentos de fazer mal a si mesma ou ao bebê"
+    ]
+  },
+  "aleitamento": {
+    "titulo": "Aleitamento Materno",
+    "descricao": "O leite materno é o melhor alimento para o bebê nos primeiros 6 meses de vida. Veja orientações para uma amamentação tranquila.",
+    "pega_correta": {
+      "titulo": "Pega Correta e Posições",
+      "orientacoes": [
+        "O bebê deve abocanhar toda a aréola (parte escura), não apenas o bico do peito.",
+        "O queixo do bebê deve encostar no peito e o nariz ficar livre.",
+        "Os lábios do bebê devem ficar virados para fora (como 'boca de peixe').",
+        "Você não deve sentir dor. Se doer, retire o bebê com cuidado (coloque o dedo mínimo no canto da boca dele) e tente novamente.",
+        "Posições comuns: tradicional (bebê de frente), cavalinho, deitada de lado, invertida (bola de futebol americano).",
+        "Experimente diferentes posições até encontrar a mais confortável para vocês."
+      ]
+    },
+    "dor_fissuras": {
+      "titulo": "Dor e Fissuras",
+      "orientacoes": [
+        "A dor nos primeiros dias pode ser normal enquanto vocês se adaptam, mas não deve ser intensa.",
+        "Fissuras (rachaduras) no mamilo geralmente indicam pega incorreta.",
+        "Após a mamada, passe um pouco do próprio leite no mamilo e deixe secar ao ar.",
+        "Evite usar sabonete ou cremes no mamilo sem orientação.",
+        "Se a dor for intensa ou as fissuras não melhorarem, procure ajuda de um profissional de saúde ou banco de leite."
+      ]
+    },
+    "livre_demanda": {
+      "titulo": "Livre Demanda e Sinais de Fome",
+      "orientacoes": [
+        "Amamente sempre que o bebê mostrar sinais de fome — não precisa esperar horário fixo.",
+        "Sinais de fome: bebê leva a mão à boca, faz movimentos de sucção, vira a cabeça procurando o peito, fica agitado.",
+        "O choro é um sinal tardio de fome — tente oferecer o peito antes de o bebê chorar muito.",
+        "Nos primeiros dias, o bebê pode mamar de 8 a 12 vezes por dia (ou mais).",
+        "Sinais de que o bebê está mamando bem: faz xixi claro pelo menos 6 vezes ao dia, ganha peso adequadamente, fica satisfeito após as mamadas."
+      ]
+    },
+    "ordenha_armazenamento": {
+      "titulo": "Ordenha e Armazenamento (Resumo)",
+      "orientacoes": [
+        "A ordenha pode ser feita manualmente ou com bomba.",
+        "Lave bem as mãos antes de ordenhar.",
+        "Armazene o leite em frasco de vidro com tampa plástica, previamente fervido.",
+        "Na geladeira: válido por até 12 horas.",
+        "No freezer: válido por até 15 dias.",
+        "Para descongelar, coloque o frasco em banho-maria com o fogo desligado. Nunca use micro-ondas.",
+        "Leite doado pode salvar vidas — procure o banco de leite mais próximo."
+      ]
+    },
+    "quando_procurar_ajuda": [
+      "Dor intensa ao amamentar que não melhora com ajuste da pega.",
+      "Mama muito vermelha, quente, inchada e dolorida (pode ser mastite).",
+      "Febre associada a dor na mama.",
+      "Bebê não ganha peso ou perde peso após a primeira semana.",
+      "Bebê recusa o peito repetidamente.",
+      "Você sente que não tem leite suficiente (um profissional pode avaliar).",
+      "Procure um banco de leite humano ou UBS para apoio gratuito."
+    ]
+  },
+  "alertas": {
+    "titulo": "Sinais de Alerta",
+    "descricao": "Fique atenta a estes sinais. Se apresentar qualquer um deles, procure atendimento médico imediatamente.",
+    "gestante": {
+      "titulo": "Sinais de Alerta na Gestação",
+      "sinais": [
+        {
+          "sinal": "Sangramento vaginal",
+          "descricao": "Qualquer sangramento durante a gestação deve ser avaliado com urgência."
+        },
+        {
+          "sinal": "Dor abdominal forte",
+          "descricao": "Dor intensa que não passa, diferente de cólicas leves."
+        },
+        {
+          "sinal": "Perda de líquido pela vagina",
+          "descricao": "Pode indicar ruptura da bolsa. O líquido costuma ser claro e sem cheiro."
+        },
+        {
+          "sinal": "Febre (acima de 37,8 °C)",
+          "descricao": "Pode indicar infecção. Não tome remédio por conta própria."
+        },
+        {
+          "sinal": "Dor de cabeça intensa",
+          "descricao": "Especialmente se não melhora com repouso e hidratação. Pode ser sinal de pré-eclâmpsia."
+        },
+        {
+          "sinal": "Visão turva ou embaçada",
+          "descricao": "Pode estar associada à pressão alta. Procure atendimento imediato."
+        },
+        {
+          "sinal": "Inchaço repentino no rosto ou mãos",
+          "descricao": "Diferente do inchaço leve nos pés. Pode ser sinal de pré-eclâmpsia."
+        },
+        {
+          "sinal": "Falta de ar intensa",
+          "descricao": "Dificuldade para respirar que não melhora com repouso."
+        },
+        {
+          "sinal": "Redução dos movimentos do bebê",
+          "descricao": "Se o bebê se mexer menos que o habitual, procure avaliação."
+        },
+        {
+          "sinal": "Ardência ou dor ao urinar",
+          "descricao": "Pode indicar infecção urinária, que precisa de tratamento."
+        }
+      ]
+    },
+    "pos_parto": {
+      "titulo": "Sinais de Alerta no Pós-parto",
+      "sinais": [
+        {
+          "sinal": "Febre acima de 37,8 °C",
+          "descricao": "Pode indicar infecção pós-parto."
+        },
+        {
+          "sinal": "Sangramento intenso",
+          "descricao": "Sangramento que encharca mais de um absorvente por hora."
+        },
+        {
+          "sinal": "Dor forte na barriga",
+          "descricao": "Dor que não melhora e é diferente das cólicas normais do pós-parto."
+        },
+        {
+          "sinal": "Secreção com mau cheiro",
+          "descricao": "Secreção vaginal ou na cicatriz com cheiro forte pode indicar infecção."
+        },
+        {
+          "sinal": "Vermelhidão ou inchaço nos pontos",
+          "descricao": "Sinais de infecção na cicatriz da cesárea ou episiotomia."
+        },
+        {
+          "sinal": "Dor ou inchaço em uma perna",
+          "descricao": "Pode ser sinal de trombose. Procure atendimento urgente."
+        },
+        {
+          "sinal": "Dificuldade para respirar ou dor no peito",
+          "descricao": "Pode indicar complicação grave. Vá ao pronto-socorro."
+        },
+        {
+          "sinal": "Tristeza intensa por mais de 2 semanas",
+          "descricao": "Pode ser depressão pós-parto. Procure ajuda profissional."
+        },
+        {
+          "sinal": "Pensamentos de fazer mal a si ou ao bebê",
+          "descricao": "Procure ajuda imediata. Ligue 188 (CVV) ou vá a uma emergência."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "titulo": "Perguntas Frequentes",
+    "descricao": "Dúvidas comuns sobre gestação, parto e pós-parto respondidas de forma simples.",
+    "perguntas": [
+      {
+        "pergunta": "Posso pintar o cabelo durante a gestação?",
+        "resposta": "O ideal é evitar tinturas com amônia, especialmente no 1º trimestre. Após o 1º trimestre, tinturas sem amônia e à base de henna costumam ser consideradas seguras. Converse com seu médico."
+      },
+      {
+        "pergunta": "Posso fazer exercício físico na gravidez?",
+        "resposta": "Sim! Atividades leves a moderadas como caminhada, hidroginástica e yoga para gestantes são recomendadas, desde que liberadas pelo seu médico. Evite esportes de impacto e exercícios deitada de barriga para cima após o 1º trimestre."
+      },
+      {
+        "pergunta": "É normal sentir muita dor nas costas?",
+        "resposta": "Dor leve a moderada nas costas é muito comum na gestação, especialmente no 3º trimestre, por causa do peso da barriga. Alongamentos, postura correta e compressas mornas podem ajudar. Se a dor for intensa, converse com seu médico."
+      },
+      {
+        "pergunta": "Quantas consultas de pré-natal devo fazer?",
+        "resposta": "O Ministério da Saúde recomenda no mínimo 6 consultas, mas o ideal é: mensais até 28 semanas, quinzenais até 36 semanas e semanais até o parto. Quanto mais consultas, melhor o acompanhamento."
+      },
+      {
+        "pergunta": "Posso ter relações sexuais durante a gravidez?",
+        "resposta": "Na maioria dos casos, sim. A relação sexual é segura durante a gestação, desde que não haja contraindicação médica (como placenta prévia ou risco de parto prematuro). Converse com seu médico se tiver dúvidas."
+      },
+      {
+        "pergunta": "O que é pré-eclâmpsia?",
+        "resposta": "É uma complicação da gestação caracterizada por pressão alta e presença de proteína na urina, geralmente após 20 semanas. Pode ser grave se não tratada. Sinais incluem: dor de cabeça forte, visão turva, inchaço repentino. Faça o pré-natal corretamente para detecção precoce."
+      },
+      {
+        "pergunta": "Posso viajar de avião grávida?",
+        "resposta": "Em geral, viagens de avião são seguras até 36 semanas (gestação única) ou 32 semanas (gêmeos). Após esse período, a maioria das companhias exige atestado médico. Converse com seu médico antes de viajar."
+      },
+      {
+        "pergunta": "Como sei que entrei em trabalho de parto?",
+        "resposta": "Os sinais mais comuns são: contrações regulares (a cada 5 minutos, durando 1 minuto, por 1 hora), perda do tampão mucoso (secreção gelatinosa), ruptura da bolsa (perda de líquido). Na dúvida, vá à maternidade."
+      },
+      {
+        "pergunta": "O que é o teste do pezinho?",
+        "resposta": "É um exame feito no bebê entre o 3º e 5º dia de vida, com uma gotinha de sangue do calcanhar. Detecta doenças graves que, se tratadas cedo, não causam problemas. É gratuito e obrigatório."
+      },
+      {
+        "pergunta": "Até quando devo amamentar exclusivamente?",
+        "resposta": "A recomendação da OMS e do Ministério da Saúde é amamentação exclusiva (só leite materno, sem água, chá ou outros alimentos) até os 6 meses de idade. Após os 6 meses, introduza alimentos complementares mantendo a amamentação até 2 anos ou mais."
+      },
+      {
+        "pergunta": "É normal o bebê perder peso nos primeiros dias?",
+        "resposta": "Sim. É normal o recém-nascido perder até 10% do peso de nascimento nos primeiros dias. Ele deve recuperar o peso até o 10º–14º dia de vida. Se a perda for maior ou demorar para recuperar, converse com o pediatra."
+      },
+      {
+        "pergunta": "Posso tomar café durante a gestação?",
+        "resposta": "Em quantidade moderada, sim. O recomendado é não ultrapassar 200 mg de cafeína por dia (cerca de 1 xícara de café coado). Lembre-se que chá preto, chá verde, refrigerante de cola e chocolate também contêm cafeína."
+      }
+    ]
+  },
+  "ferramentas": {
+    "titulo": "Ferramentas Úteis",
+    "descricao": "Calculadoras e checklists para ajudar no dia a dia da gestação.",
+    "calculadora_dpp": {
+      "titulo": "Calculadora de DPP (Data Provável do Parto)",
+      "descricao": "Informe o primeiro dia da sua última menstruação (DUM) para calcular a data provável do parto.",
+      "instrucao": "A DPP é calculada somando 280 dias (40 semanas) à data da última menstruação. É uma estimativa — o bebê pode nascer entre 37 e 42 semanas."
+    },
+    "calculadora_ig": {
+      "titulo": "Calculadora de Idade Gestacional",
+      "descricao": "Informe o primeiro dia da sua última menstruação para saber quantas semanas de gestação você tem hoje.",
+      "instrucao": "A idade gestacional é contada a partir do primeiro dia da última menstruação (DUM)."
+    },
+    "checklist_prenatal": {
+      "titulo": "Checklist — Consulta do Pré-natal",
+      "itens": [
+        "Cartão da gestante atualizado",
+        "Resultados de exames recentes",
+        "Lista de medicamentos que está tomando",
+        "Anotação de sintomas ou dúvidas",
+        "Documento de identidade",
+        "Cartão do plano de saúde (se tiver)"
+      ]
+    },
+    "checklist_bolsa": {
+      "titulo": "Checklist — Bolsa da Maternidade",
+      "mae": [
+        "Documentos (RG, CPF, cartão do pré-natal, plano de saúde)",
+        "Camisolas/pijamas com abertura frontal",
+        "Sutiã de amamentação",
+        "Calcinha confortável",
+        "Absorvente pós-parto",
+        "Chinelo de borracha",
+        "Itens de higiene pessoal",
+        "Meias",
+        "Roupa para saída"
+      ],
+      "bebe": [
+        "Bodies (manga curta e longa)",
+        "Macacões/mijões",
+        "Meias e luvas",
+        "Touca",
+        "Fraldas descartáveis RN",
+        "Manta leve",
+        "Roupa para saída",
+        "Bebê conforto (cadeirinha para carro)"
+      ]
+    }
+  },
+  "fontes": {
+    "titulo": "Fontes e Referências",
+    "descricao": "Este material foi elaborado com base em fontes confiáveis de saúde pública e organizações reconhecidas.",
+    "lista": [
+      {
+        "nome": "Ministério da Saúde — Caderneta da Gestante",
+        "url": "https://www.gov.br/saude"
+      },
+      {
+        "nome": "Organização Mundial da Saúde (OMS)",
+        "url": "https://www.who.int"
+      },
+      {
+        "nome": "Federação Brasileira das Associações de Ginecologia e Obstetrícia (FEBRASGO)",
+        "url": "https://www.febrasgo.org.br"
+      },
+      {
+        "nome": "Sociedade Brasileira de Pediatria (SBP)",
+        "url": "https://www.sbp.com.br"
+      },
+      {
+        "nome": "Rede Brasileira de Bancos de Leite Humano",
+        "url": "https://rfrblh.fiocruz.br"
+      },
+      {
+        "nome": "UNICEF Brasil",
+        "url": "https://www.unicef.org/brazil"
+      },
+      {
+        "nome": "Programa Nacional de Imunizações (PNI)",
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/calendario-nacional-de-vacinacao"
+      }
+    ]
+  }
+}

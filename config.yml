@@ -1,0 +1,275 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+# Edição do arquivo content.json
+collections:
+  - name: "configuracoes"
+    label: "Configurações do Site"
+    files:
+      - name: "conteudo"
+        label: "Conteúdo Principal (content.json)"
+        file: "content.json"
+        format: "json"
+        fields:
+          # ===== SITE =====
+          - label: "Configurações do Site"
+            name: "site"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Subtítulo", name: "subtitulo", widget: "string" }
+              - { label: "Aviso Importante", name: "aviso", widget: "text" }
+              - { label: "Atualizado em", name: "atualizado", widget: "string" }
+
+          # ===== INÍCIO =====
+          - label: "Página Inicial"
+            name: "inicio"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Subtítulo", name: "subtitulo", widget: "text" }
+              - label: "Cards de Atalho"
+                name: "cards"
+                widget: "list"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "string" }
+                  - { label: "Link", name: "link", widget: "string" }
+                  - { label: "Ícone (emoji)", name: "icone", widget: "string" }
+              - label: "Como Usar"
+                name: "como_usar"
+                widget: "list"
+                fields:
+                  - { label: "Passo (número)", name: "passo", widget: "number" }
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "string" }
+
+          # ===== TRILHAS =====
+          - label: "Trilhas"
+            name: "trilhas"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Gestação"
+                name: "gestacao"
+                widget: "list"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Orientações", name: "orientacoes", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+                  - { label: "Checklist", name: "checklist", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+              - label: "Pós-parto"
+                name: "pos_parto"
+                widget: "list"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Orientações", name: "orientacoes", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+                  - { label: "Checklist", name: "checklist", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+
+          # ===== PRÉ-NATAL =====
+          - label: "Pré-natal"
+            name: "prenatal"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Exames"
+                name: "exames"
+                widget: "list"
+                fields:
+                  - { label: "Trimestre", name: "trimestre", widget: "string" }
+                  - { label: "Lista de Exames", name: "lista", widget: "list", field: { label: "Exame", name: "exame", widget: "string" } }
+              - label: "Vacinas"
+                name: "vacinas"
+                widget: "list"
+                fields:
+                  - { label: "Nome", name: "nome", widget: "string" }
+                  - { label: "Quando", name: "quando", widget: "string" }
+                  - { label: "Observação", name: "obs", widget: "string" }
+              - label: "Sinais Comuns vs Alerta"
+                name: "sinais_comuns_vs_alerta"
+                widget: "object"
+                fields:
+                  - { label: "Sinais Comuns", name: "comuns", widget: "list", field: { label: "Sinal", name: "sinal", widget: "string" } }
+                  - { label: "Sinais de Alerta", name: "alerta", widget: "list", field: { label: "Sinal", name: "sinal", widget: "string" } }
+              - { label: "Dicas de Alimentação", name: "dicas_alimentacao", widget: "list", field: { label: "Dica", name: "dica", widget: "string" } }
+              - { label: "Perguntas para Consulta", name: "perguntas_consulta", widget: "list", field: { label: "Pergunta", name: "pergunta", widget: "string" } }
+
+          # ===== PARTO =====
+          - label: "Parto"
+            name: "parto"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Tipos de Parto"
+                name: "tipos"
+                widget: "list"
+                fields:
+                  - { label: "Nome", name: "nome", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "text" }
+                  - { label: "Vantagens", name: "vantagens", widget: "list", field: { label: "Vantagem", name: "vantagem", widget: "string" } }
+              - label: "Plano de Parto"
+                name: "plano_parto"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "text" }
+                  - { label: "Itens", name: "itens", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+              - { label: "Quando Ir para Maternidade", name: "quando_ir_maternidade", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - { label: "Direitos", name: "direitos", widget: "list", field: { label: "Direito", name: "direito", widget: "string" } }
+              - label: "Bolsa Maternidade"
+                name: "bolsa_maternidade"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Itens da Mãe", name: "mae", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+                  - { label: "Itens do Bebê", name: "bebe", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+
+          # ===== PUERPÉRIO =====
+          - label: "Puerpério"
+            name: "puerperio"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - { label: "O que é", name: "o_que_e", widget: "text" }
+              - { label: "Sangramento e Cólicas", name: "sangramento_colicas", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - { label: "Cuidados com Pontos", name: "cuidados_pontos", widget: "list", field: { label: "Cuidado", name: "cuidado", widget: "string" } }
+              - label: "Saúde Mental"
+                name: "saude_mental"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Conteúdo", name: "conteudo", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - { label: "Quando Procurar Atendimento", name: "quando_procurar_atendimento", widget: "list", field: { label: "Sinal", name: "sinal", widget: "string" } }
+
+          # ===== ALEITAMENTO =====
+          - label: "Aleitamento Materno"
+            name: "aleitamento"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Pega Correta"
+                name: "pega_correta"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Orientações", name: "orientacoes", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - label: "Dor e Fissuras"
+                name: "dor_fissuras"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Orientações", name: "orientacoes", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - label: "Livre Demanda"
+                name: "livre_demanda"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Orientações", name: "orientacoes", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - label: "Ordenha e Armazenamento"
+                name: "ordenha_armazenamento"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Orientações", name: "orientacoes", widget: "list", field: { label: "Orientação", name: "orientacao", widget: "string" } }
+              - { label: "Quando Procurar Ajuda", name: "quando_procurar_ajuda", widget: "list", field: { label: "Sinal", name: "sinal", widget: "string" } }
+
+          # ===== ALERTAS =====
+          - label: "Sinais de Alerta"
+            name: "alertas"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Gestante"
+                name: "gestante"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - label: "Sinais"
+                    name: "sinais"
+                    widget: "list"
+                    fields:
+                      - { label: "Sinal", name: "sinal", widget: "string" }
+                      - { label: "Descrição", name: "descricao", widget: "string" }
+              - label: "Pós-parto"
+                name: "pos_parto"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - label: "Sinais"
+                    name: "sinais"
+                    widget: "list"
+                    fields:
+                      - { label: "Sinal", name: "sinal", widget: "string" }
+                      - { label: "Descrição", name: "descricao", widget: "string" }
+
+          # ===== FAQ =====
+          - label: "Perguntas Frequentes"
+            name: "faq"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Perguntas"
+                name: "perguntas"
+                widget: "list"
+                fields:
+                  - { label: "Pergunta", name: "pergunta", widget: "string" }
+                  - { label: "Resposta", name: "resposta", widget: "text" }
+
+          # ===== FERRAMENTAS =====
+          - label: "Ferramentas"
+            name: "ferramentas"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Calculadora DPP"
+                name: "calculadora_dpp"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "text" }
+                  - { label: "Instrução", name: "instrucao", widget: "text" }
+              - label: "Calculadora IG"
+                name: "calculadora_ig"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "text" }
+                  - { label: "Instrução", name: "instrucao", widget: "text" }
+              - label: "Checklist Pré-natal"
+                name: "checklist_prenatal"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Itens", name: "itens", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+              - label: "Checklist Bolsa"
+                name: "checklist_bolsa"
+                widget: "object"
+                fields:
+                  - { label: "Título", name: "titulo", widget: "string" }
+                  - { label: "Itens da Mãe", name: "mae", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+                  - { label: "Itens do Bebê", name: "bebe", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+
+          # ===== FONTES =====
+          - label: "Fontes e Referências"
+            name: "fontes"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descrição", name: "descricao", widget: "text" }
+              - label: "Lista de Fontes"
+                name: "lista"
+                widget: "list"
+                fields:
+                  - { label: "Nome", name: "nome", widget: "string" }
+                  - { label: "URL", name: "url", widget: "string" }
